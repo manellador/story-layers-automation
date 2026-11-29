@@ -159,5 +159,19 @@
     "city": "תל אביב",
     "type": "fair",
     "first_seen_date": "2026-11-28"
+  },
+  {
+    "name": "Challenge ISRAMAN 2027",
+    "date": "2027-01-29",
+    "city": "אילת",
+    "type": "race",
+    "first_seen_date": "2026-11-29"
+  },
+  {
+    "name": "HANUKKA WINTER MARKET - שוק חדרה",
+    "date": "2026-12-03",
+    "city": "חדרה",
+    "type": "fair",
+    "first_seen_date": "2026-11-29"
   }
 ]
